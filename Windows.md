@@ -83,8 +83,19 @@ EXIT - Exits the command line
 
 --------------------------------------------------------------
 ## Command Line Cheat Sheet from:
-
 https://www.stationx.net/windows-command-line-cheat-sheet/
+
+Directory Navigation
+
+<img width="398" alt="image" src="https://github.com/champccdc/2024/assets/90421152/65ee8fff-444a-4f80-abe0-bf331450f767">
+
+<img width="398" alt="image" src="https://github.com/champccdc/2024/assets/90421152/da3172e1-aa81-43a3-8b19-8a67da1ee878">
+
+<img width="400" alt="image" src="https://github.com/champccdc/2024/assets/90421152/7706a8c9-f8bd-471d-9212-d347fb2a4646">
+
+
+
+
 
 --------------------------------------------------------------
 
