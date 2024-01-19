@@ -102,6 +102,7 @@ alpine
 decision-optimization-ibm-cloud-pak-data-cve-2022-31030-cve-2022-23471)
 
          * Gives short description of vulnerability along with CVEID
+---------------------------------------------------------------------------------------------------------------------------
 
 * **Docker**
 
@@ -156,6 +157,7 @@ decision-optimization-ibm-cloud-pak-data-cve-2022-31030-cve-2022-23471)
       * (https://www.redhat.com/en/blog/hardening-docker-containers-images-and-host-security-toolkit)
 
          * Hardening methods
+-------------------------------------------------------------------------------------------------------------------------
 
 * **RHEL**
 
@@ -187,6 +189,8 @@ decision-optimization-ibm-cloud-pak-data-cve-2022-31030-cve-2022-23471)
       * [Vulnerability and threat mitigation features in Red Hat Enterprise Linux - redhat](https://access.redhat.com/articles/65299)
 
       * [Assessing and Monitoring Security Vulnerabilities on RHEL Systems Red Hat Insights 1-latest - redhat](https://access.redhat.com/documentation/en-us/red_hat_insights/1-latest/html-single/assessing_and_monitoring_security_vulnerabilities_on_rhel_systems/index)
+
+--------------------------------------------------------------------------------------------------
 
 * **Ubuntu**
 
@@ -220,6 +224,8 @@ decision-optimization-ibm-cloud-pak-data-cve-2022-31030-cve-2022-23471)
       * [Ubuntu Server Hardening Guide - NuHarbor Security](https://www.nuharborsecurity.com/blog/ubuntu-server-hardening-guide-2)
 
       * [Spectre & Meltdown vulnerability/mitigation checker - Ubuntu](https://manpages.ubuntu.com/manpages/jammy/man1/spectre-meltdown-checker.1.html)
+
+--------------------------------------------------------------------------------------------------------------------------------
 
 * **Wazuh**
 
@@ -266,6 +272,8 @@ decision-optimization-ibm-cloud-pak-data-cve-2022-31030-cve-2022-23471)
       * [Hack Series: Is your Ansible Package Configuration Secure? - include scurity](https://blog.includesecurity.com/2021/06/hack-series-is-your-ansible-package-configuration-secure/)
 
          * Describes some CVEs and gives tips on securing ansible
+
+-----------------------------------------------------------------------------------------------------------------------
 
 * **HAProxy**
 
