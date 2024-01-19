@@ -245,6 +245,9 @@ decision-optimization-ibm-cloud-pak-data-cve-2022-31030-cve-2022-23471)
 
       * [Vulnerability detection - Proof of Concept guide · Wazuh documentation](https://documentation.wazuh.com/current/proof-of-concept-guide/poc-vulnerability-detection.html)
 
+
+-----------------------------------------------------------------------------------------------------------------
+
 * **Ansible**
 
    * Command Cheat Sheet
