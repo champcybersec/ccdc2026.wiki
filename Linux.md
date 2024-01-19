@@ -69,6 +69,8 @@ Similar to GlassWire (but non-paywalled)
 
          * [Hardening Guide - Authentication Mechanisms | Kubernetes](https://kubernetes.io/docs/concepts/security/hardening-guide/authentication-mechanisms/)
 
+---------------------------------------------------------------------------------------------------------------------------
+
 * **Containerd**
 
    * ctr
