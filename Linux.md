@@ -3,6 +3,8 @@
 Similar to GlassWire (but non-paywalled)
 
 
+Linpeas https://github.com/peass-ng/PEASS-ng/blob/master/linPEAS/README.md
+
 * **Kubernetes**
 
    * Kubectl(Cmd line config tool for kubernetes)
