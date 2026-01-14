@@ -301,7 +301,7 @@ decision-optimization-ibm-cloud-pak-data-cve-2022-31030-cve-2022-23471)
 
 
 
-<html><head></head><body><h1>Resources &amp; Script Inspiration</h1>
+<html><head></head><body><h1>2026 amp; Script Inspiration</h1>
 <h2>Grafana</h2>
 <p><strong>Documentation:</strong> https://grafana.com/docs/grafana/latest/setup-grafana/configure-security/</p>
 <p><strong>Description:</strong> Grafana documentation on security.</p>
