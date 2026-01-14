@@ -302,11 +302,6 @@ decision-optimization-ibm-cloud-pak-data-cve-2022-31030-cve-2022-23471)
 
 
 <html><head></head><body><h1>Resources &amp; Script Inspiration</h1>
-<h2>LinPEAS</h2>
-<p><strong>GitHub:</strong> https://github.com/peass-ng/PEASS-ng/tree/master/linPEAS</p>
-<p><strong>Description:</strong> A script that searches for possible paths to escalate privileges on Linux/Unix*/MacOS hosts.</p>
-<p><strong>Notes:</strong> Decent prebuilt script that can do a lot for us if we need fast privilege escalation.</p>
-<hr>
 <h2>Grafana</h2>
 <p><strong>Documentation:</strong> https://grafana.com/docs/grafana/latest/setup-grafana/configure-security/</p>
 <p><strong>Description:</strong> Grafana documentation on security.</p>
