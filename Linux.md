@@ -324,7 +324,8 @@ decision-optimization-ibm-cloud-pak-data-cve-2022-31030-cve-2022-23471)
 <p><strong>Notes:</strong> I need this personally - NU used a YAML file to deploy this - use a separate dir for bins (can be compressed).</p>
 <hr>
 <h2>Default PAM Conf</h2>
-<p><strong>GitLab:</strong> https://gitlab.com/nuccdc/tools/-/tree/master/scripts/unix/default_pamconfs/debian?ref_type=heads</p>
+GitLab:
+https://gitlab.com/nuccdc/tools/-/tree/master/scripts/unix/default_pamconfs/debian?ref_type=heads
 <p><strong>Description:</strong> All the defaults for PAM that we should probably have.</p>
 <p><strong>Notes:</strong> Take these into consideration for how we can harden Pam better.</p>
 <hr>
