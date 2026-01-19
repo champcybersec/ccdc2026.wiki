@@ -334,7 +334,7 @@ https://gitlab.com/nuccdc/tools/-/tree/master/scripts/unix/default_pamconfs/debi
 Item | Notes
 -- | --
 Falco plugins | —
-Hardening WordPress | Wordpress template box on Debian
+Hardening WordPress | [Wordpress template box on Debian](https://developer.wordpress.org/advanced-administration/security/hardening/)
 Teleport harden | What on god's green earth does Teleport run on?
 What CRI are they using | —
 Top level links page | —
