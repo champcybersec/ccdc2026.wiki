@@ -1,3 +1,3 @@
-Welcome to the 2025 wiki!
+Welcome to the 2026 wiki!
 
 See the sidebar to the right
