@@ -1,5 +1,11 @@
+## Tools QUICK
+<h3>kube-bench</h3>
+<p><strong>GitHub:</strong> https://github.com/aquasecurity/kube-bench</p>
+<p><strong>Description:</strong> Kubernetes health check script.</p>
+<p><strong>Notes:</strong> I need this personally - NU used a YAML file to deploy this - use a separate dir for bins (can be compressed).</p>
 
-* **Kubernetes**
+
+## **Kubernetes**
 
    * Kubectl(Cmd line config tool for kubernetes)
       
@@ -65,9 +71,8 @@
 
          * [Hardening Guide - Authentication Mechanisms | Kubernetes](https://kubernetes.io/docs/concepts/security/hardening-guide/authentication-mechanisms/)
 
----------------------------------------------------------------------------------------------------------------------------
 
-* **Containerd**
+## **Containerd**
 
    * ctr
 
@@ -100,9 +105,9 @@ alpine
 decision-optimization-ibm-cloud-pak-data-cve-2022-31030-cve-2022-23471)
 
          * Gives short description of vulnerability along with CVEID
----------------------------------------------------------------------------------------------------------------------------
 
-* **Docker**
+
+## **Docker**
 
    * CLI
 
@@ -155,4 +160,4 @@ decision-optimization-ibm-cloud-pak-data-cve-2022-31030-cve-2022-23471)
       * (https://www.redhat.com/en/blog/hardening-docker-containers-images-and-host-security-toolkit)
 
          * Hardening methods
--------------------------------------------------------------------------------------------------------------------------
+

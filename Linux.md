@@ -1,6 +1,4 @@
-## Tools
-* **SniffNet** (https://github.com/GyulyVGC/sniffnet) - Similar to GlassWire (but non-paywalled)
-* **Linpeas** https://github.com/peass-ng/PEASS-ng/blob/master/linPEAS/README.md
+# Linux Cheat Sheets & Misc
 
 ## RHEL Stuff
 
@@ -33,9 +31,9 @@
 
       * [Assessing and Monitoring Security Vulnerabilities on RHEL Systems Red Hat Insights 1-latest - redhat](https://access.redhat.com/documentation/en-us/red_hat_insights/1-latest/html-single/assessing_and_monitoring_security_vulnerabilities_on_rhel_systems/index)
 
---------------------------------------------------------------------------------------------------
 
-* **Ubuntu**
+
+## Ubuntu
 
    * Command cheat sheet
       * [Linux Commands Cheat Sheet: Beginner to Advanced - GeeksforGeeks](https://www.geeksforgeeks.org/linux-commands-cheat-sheet/)
@@ -68,9 +66,8 @@
 
       * [Spectre & Meltdown vulnerability/mitigation checker - Ubuntu](https://manpages.ubuntu.com/manpages/jammy/man1/spectre-meltdown-checker.1.html)
 
---------------------------------------------------------------------------------------------------------------------------------
 
-* **Wazuh**
+## Wazuh
 
    * Command cheat sheet
 
@@ -87,9 +84,8 @@
       * [Vulnerability detection - Proof of Concept guide · Wazuh documentation](https://documentation.wazuh.com/current/proof-of-concept-guide/poc-vulnerability-detection.html)
 
 
------------------------------------------------------------------------------------------------------------------
 
-* **Ansible**
+## **Ansible**
 
    * Command Cheat Sheet
 
@@ -121,7 +117,7 @@
 
 -----------------------------------------------------------------------------------------------------------------------
 
-* **HAProxy**
+## **HAProxy**
 
    * Cheat Sheet
 
@@ -140,29 +136,9 @@
 
 
 
-<html><head></head><body><h1>2026 Script Inspiration</h1>
-<h2>Grafana</h2>
-<p><strong>Documentation:</strong> https://grafana.com/docs/grafana/latest/setup-grafana/configure-security/</p>
-<p><strong>Description:</strong> Grafana documentation on security.</p>
-<p><strong>Notes:</strong></p>
-<ul>
-<li>If internal service only, block any connection to other subnets and public network in firewall</li>
-<li>Standard box hardening and audit</li>
-<li>Check service accounts and API keys for any unknowns</li>
-<li>Configure secret scanning or immediately regenerate keys (research needed)</li>
-<li>Disable anonymous access</li>
-<li>Check viewer query permissions</li>
-<li>Check request security settings (restricts access to things Grafana should be able to access but users shouldn't)</li>
-<li>Enable secure cookies</li>
-<li>Enforce domain verification</li>
-</ul>
-<hr>
-<h2>kube-bench</h2>
-<p><strong>GitHub:</strong> https://github.com/aquasecurity/kube-bench</p>
-<p><strong>Description:</strong> Kubernetes health check script.</p>
-<p><strong>Notes:</strong> I need this personally - NU used a YAML file to deploy this - use a separate dir for bins (can be compressed).</p>
-<hr>
-<h2>Default PAM Conf</h2>
+## 2026 Script Inspiration
+
+### Default PAM Conf
 GitLab:
 https://gitlab.com/nuccdc/tools/-/tree/master/scripts/unix/default_pamconfs/debian?ref_type=heads
 <p><strong>Description:</strong> All the defaults for PAM that we should probably have.</p>
@@ -177,5 +153,3 @@ Hardening WordPress | [Official Guide for Hardening](https://developer.wordpress
 Teleport harden | What on god's green earth does Teleport run on?
 What CRI are they using | —
 Top level links page | —
-
-</body></html>
