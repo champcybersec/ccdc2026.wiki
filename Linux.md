@@ -134,18 +134,6 @@
       * https://cve.mitre.org/cgi-bin/cvekey.cgi?keyword=HAProxy
 
 
-
-
-## 2026 Script Inspiration
-
-### Default PAM Conf
-GitLab:
-https://gitlab.com/nuccdc/tools/-/tree/master/scripts/unix/default_pamconfs/debian?ref_type=heads
-<p><strong>Description:</strong> All the defaults for PAM that we should probably have.</p>
-<p><strong>Notes:</strong> Take these into consideration for how we can harden Pam better.</p>
-<hr>
-<h2>TODO / Research Items</h2>
-
 Item | Notes
 -- | --
 Falco plugins | —
