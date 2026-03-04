@@ -5,5 +5,6 @@ Brute force detection, can fine tune rules by seeing if we shut out any scoring 
 
 
 
-(Keycloak best practices)[https://documentation.cloud-iam.com/resources/keycloak-best-practices-guide.html]
+
+https://documentation.cloud-iam.com/resources/keycloak-best-practices-guide.html
 Nothing that keycloack specific in here but not a terrible resource
